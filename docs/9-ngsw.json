@@ -1,0 +1,89 @@
+{
+  "configVersion": 1,
+  "timestamp": 1796130682919,
+  "index": "/masrofi-app/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/masrofi-app/chunk-1WgjXSTw.js",
+        "/masrofi-app/chunk-8NutkJon.js",
+        "/masrofi-app/chunk-BOs86ltJ.js",
+        "/masrofi-app/chunk-CEEjRaGZ.js",
+        "/masrofi-app/chunk-DT8qh7BI.js",
+        "/masrofi-app/chunk-FAL4SVEV.js",
+        "/masrofi-app/chunk-QGDlViYF.js",
+        "/masrofi-app/chunk-QYRNJUB2.js",
+        "/masrofi-app/chunk-SWCFGJJZ.js",
+        "/masrofi-app/chunk-TEQBCILC.js",
+        "/masrofi-app/chunk-WQ9R-N_w.js",
+        "/masrofi-app/index.html",
+        "/masrofi-app/main-CB2DMA7X.js",
+        "/masrofi-app/manifest.webmanifest",
+        "/masrofi-app/styles-AJ6ZKFLR.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/masrofi-app/icons/icon-192.png",
+        "/masrofi-app/icons/icon-512.png",
+        "/masrofi-app/icons/icon-maskable-512.png",
+        "/masrofi-app/icons/icon.svg"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [],
+  "hashTable": {
+    "/masrofi-app/chunk-1WgjXSTw.js": "d302cabc4fe734b95477086e5dd74d971b45bc5d",
+    "/masrofi-app/chunk-8NutkJon.js": "6b708782f482d8ff11831364fd3d6f26479be46b",
+    "/masrofi-app/chunk-BOs86ltJ.js": "f7b7e12425b382065023f75bc51cad30e6f73be8",
+    "/masrofi-app/chunk-CEEjRaGZ.js": "38a195c7f1af21688ec4fc434c5792cc02e6225f",
+    "/masrofi-app/chunk-DT8qh7BI.js": "8551c887832ed0c5c5c330514661f519810bde0c",
+    "/masrofi-app/chunk-FAL4SVEV.js": "4bb510beaed300c38c710c2ad4b4bed43d7cf9f3",
+    "/masrofi-app/chunk-QGDlViYF.js": "2acd4a75e3f34a4ee12c9b32432be64a378d7af1",
+    "/masrofi-app/chunk-QYRNJUB2.js": "1df403d20852294bd96ba6ecd0810b3d301aaeae",
+    "/masrofi-app/chunk-SWCFGJJZ.js": "fd05cae7c7e9e8e86abc1ea7d18a8d4336e6ac95",
+    "/masrofi-app/chunk-TEQBCILC.js": "d22b81ccc950461c42062f5b59a0967249982964",
+    "/masrofi-app/chunk-WQ9R-N_w.js": "f71248f58d0b7b120cfbb38d82b2200911b5ac22",
+    "/masrofi-app/icons/icon-192.png": "88e23c46eaba8fa445b6404d8065c108e9972330",
+    "/masrofi-app/icons/icon-512.png": "04ddcdf83bde83e7fd3371e3319fa6682f16a610",
+    "/masrofi-app/icons/icon-maskable-512.png": "64b3767545c4dd603500054c0a58a0453b32a438",
+    "/masrofi-app/icons/icon.svg": "3108d2538cfe5046d5ce6b4d83359037cca9e9e1",
+    "/masrofi-app/index.html": "ff3a3030d8acc3399266ee4fe0032725e33b04b0",
+    "/masrofi-app/main-CB2DMA7X.js": "559ba786c2f25c0c922a72b7ba458e8c5d87a459",
+    "/masrofi-app/manifest.webmanifest": "0ed854f7896f97b1ea15a3b4160f9d7488193889",
+    "/masrofi-app/styles-AJ6ZKFLR.css": "1f8aa4937a244be1dea0fe40fa680fbcacd90ff3"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}
