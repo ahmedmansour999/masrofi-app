@@ -238,7 +238,9 @@ h3 { font-size: 16px; font-weight: 700; letter-spacing: -.01em; }
 .tabbar button.on:not(.fab) { background: var(--primary-soft); }
 .tabbar .fab { width: 60px; height: 60px; margin: -34px 8px 0; border: 5px solid var(--bg); box-shadow: 0 12px 24px -6px rgba(13,122,112,.55); }
 
-.sheet { padding: 24px 22px calc(28px + env(safe-area-inset-bottom)); }
+/* The modal wrapper clips its slot content and never becomes a scroller, so the sheet must scroll itself. */
+ion-modal.sheet-modal::part(content) { overflow: hidden; }
+.sheet { padding: 24px 22px calc(28px + env(safe-area-inset-bottom)); max-height: 92vh; max-height: 92dvh; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
 .sheet-h { margin-bottom: 20px; }
 .voice { padding: 16px; border-radius: 20px; margin-bottom: 20px; }
 .plan { padding: 20px 22px; } .plan-n { margin: 12px 0 10px; } .plan-a { margin-top: 16px; }
