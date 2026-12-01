@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1796129511050,
+  "timestamp": 1796130942509,
   "index": "/masrofi-app/index.html",
   "assetGroups": [
     {
@@ -65,7 +65,7 @@
     "/masrofi-app/index.html": "712993e8981fa8492c505703186c4a2599d0d5b6",
     "/masrofi-app/main-6GLZOSNW.js": "6e5016314fd189848e336a227793fe647f70df1c",
     "/masrofi-app/manifest.webmanifest": "0ed854f7896f97b1ea15a3b4160f9d7488193889",
-    "/masrofi-app/styles-6D43SQWW.css": "eeca43a44f188bd0e3de30792c4d7f733c45d23c"
+    "/masrofi-app/styles-6D43SQWW.css": "1f8aa4937a244be1dea0fe40fa680fbcacd90ff3"
   },
   "navigationUrls": [
     {
