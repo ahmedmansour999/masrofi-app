@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1796126754641,
+  "timestamp": 1796129511050,
   "index": "/masrofi-app/index.html",
   "assetGroups": [
     {
@@ -25,7 +25,7 @@
         "/masrofi-app/index.html",
         "/masrofi-app/main-6GLZOSNW.js",
         "/masrofi-app/manifest.webmanifest",
-        "/masrofi-app/styles-SQCWHAZE.css"
+        "/masrofi-app/styles-6D43SQWW.css"
       ],
       "patterns": []
     },
@@ -62,10 +62,10 @@
     "/masrofi-app/icons/icon-512.png": "04ddcdf83bde83e7fd3371e3319fa6682f16a610",
     "/masrofi-app/icons/icon-maskable-512.png": "64b3767545c4dd603500054c0a58a0453b32a438",
     "/masrofi-app/icons/icon.svg": "3108d2538cfe5046d5ce6b4d83359037cca9e9e1",
-    "/masrofi-app/index.html": "2404fac7340f27441cb01bfcb6e96e05241a6e4b",
+    "/masrofi-app/index.html": "712993e8981fa8492c505703186c4a2599d0d5b6",
     "/masrofi-app/main-6GLZOSNW.js": "6e5016314fd189848e336a227793fe647f70df1c",
     "/masrofi-app/manifest.webmanifest": "0ed854f7896f97b1ea15a3b4160f9d7488193889",
-    "/masrofi-app/styles-SQCWHAZE.css": "a7b8ec3ec16997bf6344c7ec4dbe24d5ceaf7f8f"
+    "/masrofi-app/styles-6D43SQWW.css": "eeca43a44f188bd0e3de30792c4d7f733c45d23c"
   },
   "navigationUrls": [
     {
